@@ -16,15 +16,7 @@ This repo contains an end-to-end ETL pipeline that pulls Marvel movie data (all 
 * [Folder structure](#folder-structure)
 * [Environment setup](#environment-setup)
 * [How it works (pipeline flow)](#how-it-works-pipeline-flow)
-* [Usage / Run locally](#usage--run-locally)
-* [Deploy to AWS Lambda](#deploy-to-aws-lambda)
-* [S3 layout](#s3-layout)
-* [Data schema](#data-schema)
-* [Testing](#testing)
-* [Troubleshooting & tips](#troubleshooting--tips)
-* [Contributing](#contributing)
-* [License & Contact](#license--contact)
-
+* 
 ---
 
 ## Project Overview
